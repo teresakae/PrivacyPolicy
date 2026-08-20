@@ -1,2 +1,0 @@
-# PrivacyPolicy
-for sci.mulate
