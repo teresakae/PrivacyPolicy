@@ -2,17 +2,17 @@
 title: Privacy Policy
 ---
 
-# Privacy Policy for sci.mulate
+# Privacy Policy for Coralize
 
-**Effective date:** August 20, 2026
+**Effective date:** October 3, 2026
 
-sci.mulate ("the app") uses your device's camera to recognize printed cards and
+Coralize ("the app") uses your device's camera to recognize printed cards and
 display AR content on top of them. This policy explains what happens to your
 data.
 
 ## Data collection
 
-sci.mulate does not collect, store, or transmit any personal data. Specifically:
+Coralize does not collect, store, or transmit any personal data. Specifically:
 
 - **Camera feed**: used live, on-device, by ARKit and Vision to detect cards
   and hand poses. No frame, image, or video is saved, recorded, or sent
@@ -25,7 +25,7 @@ sci.mulate does not collect, store, or transmit any personal data. Specifically:
 
 ## Third parties
 
-None. sci.mulate has no third-party dependencies and shares no data with
+None. Coralize has no third-party dependencies and shares no data with
 anyone.
 
 ## Children's privacy
@@ -41,3 +41,5 @@ effective date.
 ## Contact
 
 Questions about this policy: teresakaena@gmail.com
+
+Need help with the app instead? See [Support](support/).
